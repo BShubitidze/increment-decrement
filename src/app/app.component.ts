@@ -8,6 +8,7 @@ import { Component, signal, computed } from '@angular/core';
 })
 export class AppComponent {
   count = signal<number>(0);
+  doubleCount = computed(() => this.count() * 2);
 
   increment() {
     this.count.update((n) => n + 1);
